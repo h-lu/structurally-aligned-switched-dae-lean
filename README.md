@@ -1,5 +1,9 @@
 # Lean formalization: Theorems 1.2 and 1.3
 
+[![Lean verification](https://github.com/h-lu/structurally-aligned-switched-dae-lean/actions/workflows/palomar-preflight.yml/badge.svg?branch=main)](https://github.com/h-lu/structurally-aligned-switched-dae-lean/actions/runs/51671150598)
+
+**Formalization scope:** Theorems 1.2 and 1.3 of the linked paper, both registered at the pinned Palomar source. Main mechanical verification is separate and passed. [verification run](https://github.com/h-lu/structurally-aligned-switched-dae-lean/actions/runs/51671150598).
+
 [![Palomar registered](https://data.palomar-registry.org/badges/PALOMAR-2026-12-24-000283.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000283&version=1)
 
 **Official Palomar registration:** [PALOMAR-2026-12-24-000283, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000283&version=1).
